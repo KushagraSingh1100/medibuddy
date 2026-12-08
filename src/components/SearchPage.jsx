@@ -19,7 +19,7 @@ const SearchPage = ({ data, handleSearch }) => {
           placeholder="Search for a medicine"
           onChange={(e) => setSearch(e.target.value)}
         />
-        <button onClick={() => handleSearch(search)}>Search</button>
+        <button className="search-btn" onClick={() => handleSearch(search)}>Search</button>
       </div>
       <div className="cards">
         {data && data.length === 0 ? (
