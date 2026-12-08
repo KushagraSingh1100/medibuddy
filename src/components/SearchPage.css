@@ -1,22 +1,37 @@
-.home{
-    height: 50vh;
-}
-
-.cards{
-    width: screen;
-    height: max-content;
-    
-}
-
-.card-grid{
+.card-grid {
     display: grid;
     grid-template-columns: auto auto;
     gap: 4vw;
     padding: 3;
 }
 
-.medicine-card{
-    width: 40vw;
-    height: 30vh;
-    background-color: white;
+.medicine-card {
+    display: block;
+    border: 1px solid white;
+    border-radius: 8px;
+    padding: 16px;
+    margin: 10px;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+}
+
+.generic,
+.purpose {
+    color: gray;
+}
+
+.manufacturer {
+    color: black;
+    background: rgb(125, 125, 243);
+    padding: 4px 10px;
+    border-radius: 10px;
+    height: fit-content;
+}
+
+.details-link {
+    display: block;
+    text-align: right;
 }
