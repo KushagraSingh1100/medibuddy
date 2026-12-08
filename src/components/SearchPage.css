@@ -1,0 +1,22 @@
+.home{
+    height: 50vh;
+}
+
+.cards{
+    width: screen;
+    height: max-content;
+    
+}
+
+.card-grid{
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 4vw;
+    padding: 3;
+}
+
+.medicine-card{
+    width: 40vw;
+    height: 30vh;
+    background-color: white;
+}
