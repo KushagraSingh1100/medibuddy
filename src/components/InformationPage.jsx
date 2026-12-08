@@ -22,14 +22,38 @@ const InformationPage = ({ data }) => {
     <div className="info-page">
       <Link to="/">Go Back</Link>
       <h1>Brand Name: {medicine.openfda.brand_name}</h1>
-      <p><span>Generic Name:</span> {medicine.openfda.generic_name}</p>
-      <p><span>Manufacturer:</span> {medicine.openfda.manufacturer_name}</p>
-      <p><span>Route:</span> {medicine.openfda.route}</p>
-      <p><span>Active Ingredient</span>: {medicine.active_ingredient}</p>
-      <p><span>Purpose:</span> {medicine.purpose}</p>
-      <p><span>Uses:</span> {medicine.indications_and_usage}</p>
-      <p><span>Directions:</span> {medicine.dosage_and_administration}</p>
-      <p><span>Warnings:</span> {medicine.warnings}</p>
+      <p>
+        <span>Generic Name</span>
+        <br /> {medicine.openfda.generic_name}
+      </p>
+      <p>
+        <span>Manufacturer</span>
+        <br /> {medicine.openfda.manufacturer_name}
+      </p>
+      <p>
+        <span>Route</span>
+        <br /> {medicine.openfda.route}
+      </p>
+      <p>
+        <span>Active Ingredient</span>
+        <br /> {medicine.active_ingredient}
+      </p>
+      <p>
+        <span>Purpose</span>
+        <br /> {medicine.purpose}
+      </p>
+      <p>
+        <span>Uses</span>
+        <br /> {medicine.indications_and_usage}
+      </p>
+      <p>
+        <span>Directions</span>
+        <br /> {medicine.dosage_and_administration}
+      </p>
+      <p>
+        <span>Warnings</span>
+        <br /> {medicine.warnings}
+      </p>
     </div>
   );
 };

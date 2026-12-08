@@ -8,7 +8,7 @@ function App() {
 
   const handleSearch = async (query) => {
     const response = await fetch(
-      `https://api.fda.gov/drug/label.json?search=openfda.brand_name:${encodeURIComponent(query)}&limit=20`,
+      `https://api.fda.gov/drug/label.json?search=openfda.brand_name:${query}&limit=20`,
     );
     if (!response.ok) {
       setData([]);
