@@ -18,8 +18,13 @@ const SearchPage = ({ data, handleSearch }) => {
           type="text"
           placeholder="Search for a medicine"
           onChange={(e) => setSearch(e.target.value)}
+          onKeyDown={(e) => {
+            if (e.key === "Enter") handleSearch(search);
+          }}
         />
-        <button className="search-btn" onClick={() => handleSearch(search)}>Search</button>
+        <button className="search-btn" onClick={() => handleSearch(search)}>
+          Search
+        </button>
       </div>
       <div className="cards">
         {data && data.length === 0 ? (
